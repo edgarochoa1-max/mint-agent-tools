@@ -1,0 +1,259 @@
+{
+  "schema_version": "1.0",
+  "brand": "Mint.",
+  "description": "Practical tools for data and business operations.",
+  "generated_at": "2026-12-12T20:32:44.037495+00:00",
+  "source_sha256": "94c785d0edd040f0e401503868b4db9b188c13c43090b157c8d6bb8912d2d987",
+  "products": [
+    {
+      "id": "mint-margin",
+      "name": "Margin",
+      "purpose": "Calculate resale profit, ROI, selling costs, break-even prices and acquisition limits using your own comparable sales data.",
+      "delivery": "cloud",
+      "url": "https://apify.com/mintfactory/mint-margin",
+      "price_usd": null,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "mint-forge",
+      "name": "Forge",
+      "purpose": "Merge, filter, deduplicate and transform supplied JSON datasets with deterministic results.",
+      "delivery": "cloud",
+      "url": "https://apify.com/mintfactory/mint-forge",
+      "price_usd": null,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "mint-signal",
+      "name": "Signal",
+      "purpose": "Match job records and identify changes between snapshots.",
+      "delivery": "cloud",
+      "url": "https://apify.com/mintfactory/mint-signal",
+      "price_usd": null,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "mint-context",
+      "name": "Context",
+      "purpose": "Prepare text for RAG and AI workflows with deterministic chunks, exact source offsets and content fingerprints.",
+      "delivery": "cloud",
+      "url": "https://apify.com/mintfactory/mint-context",
+      "price_usd": null,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "mint-delta",
+      "name": "Delta",
+      "purpose": "Detect additions, removals and changes across datasets.",
+      "delivery": "cloud",
+      "url": "https://apify.com/mintfactory/mint-delta",
+      "price_usd": null,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "mint-pulse",
+      "name": "Pulse",
+      "purpose": "Compare website snapshots and detect changes.",
+      "delivery": "cloud",
+      "url": "https://apify.com/mintfactory/mint-pulse",
+      "price_usd": null,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "mint-sync",
+      "name": "Sync",
+      "purpose": "Reconcile inventory snapshots and detect conflicts.",
+      "delivery": "cloud",
+      "url": "https://apify.com/mintfactory/mint-sync",
+      "price_usd": null,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "mint-guard",
+      "name": "Guard",
+      "purpose": "Validate datasets and identify invalid records.",
+      "delivery": "cloud",
+      "url": "https://apify.com/mintfactory/mint-guard",
+      "price_usd": null,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "mint-price",
+      "name": "Price",
+      "purpose": "Detect price changes and purchasing opportunities.",
+      "delivery": "cloud",
+      "url": "https://apify.com/mintfactory/mint-price",
+      "price_usd": null,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "mint-ads",
+      "name": "Ads",
+      "purpose": "Compare advertising snapshots and detect changes.",
+      "delivery": "cloud",
+      "url": "https://apify.com/mintfactory/mint-ads",
+      "price_usd": null,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "delta-local",
+      "name": "Delta Local",
+      "purpose": "Compare structured data snapshots locally.",
+      "delivery": "software",
+      "url": "https://9164791490869.gumroad.com/l/vvnbpd",
+      "price_usd": 19,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "guard-local",
+      "name": "Guard Local",
+      "purpose": "Validate structured records against defined rules.",
+      "delivery": "software",
+      "url": "https://9164791490869.gumroad.com/l/umxqpv",
+      "price_usd": 19,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "data-toolkit",
+      "name": "Data Toolkit",
+      "purpose": "Six downloadable tools for data and business workflows.",
+      "delivery": "software",
+      "url": "https://9164791490869.gumroad.com/l/wqqbpd",
+      "price_usd": 79,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "website-local",
+      "name": "Website",
+      "purpose": "Turn supplied website audit findings into prioritized remediation tasks.",
+      "delivery": "software",
+      "url": "https://9164791490869.gumroad.com/l/egmpzt",
+      "price_usd": 19,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "prospect-local",
+      "name": "Prospect",
+      "purpose": "Qualify supplied prospect records using explicit business rules.",
+      "delivery": "software",
+      "url": "https://9164791490869.gumroad.com/l/nsrxiv",
+      "price_usd": 19,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "ads-local",
+      "name": "Ads",
+      "purpose": "Identify changes between supplied advertising snapshots.",
+      "delivery": "software",
+      "url": "https://9164791490869.gumroad.com/l/qjtqpjd",
+      "price_usd": 19,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "margin-local",
+      "name": "Margin Local",
+      "purpose": "Calculate resale margins, break-even prices and profitability scenarios.",
+      "delivery": "software",
+      "url": "https://9164791490869.gumroad.com/l/uepnkd",
+      "price_usd": 29,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "price-local",
+      "name": "Price Local",
+      "purpose": "Detect price drops and stock changes across product snapshots.",
+      "delivery": "software",
+      "url": "https://9164791490869.gumroad.com/l/gfafqb",
+      "price_usd": 19,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "context-local",
+      "name": "Context Local",
+      "purpose": "Prepare traceable text chunks for AI workflows.",
+      "delivery": "software",
+      "url": "https://9164791490869.gumroad.com/l/xhqwjf",
+      "price_usd": 19,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "review-local",
+      "name": "Review Local",
+      "purpose": "Analyze supplied review datasets and generate structured reports.",
+      "delivery": "software",
+      "url": "https://9164791490869.gumroad.com/l/riufut",
+      "price_usd": 19,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "supplier-local",
+      "name": "Supplier Local",
+      "purpose": "Compare supplied supplier quotes using normalized costs and deterministic evaluation.",
+      "delivery": "software",
+      "url": "https://9164791490869.gumroad.com/l/kmrlck",
+      "price_usd": 29,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "tender-local",
+      "name": "Tender Local",
+      "purpose": "Match supplied procurement notices against explicit opportunity criteria.",
+      "delivery": "software",
+      "url": "https://9164791490869.gumroad.com/l/xqjkuw",
+      "price_usd": 29,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "join-local",
+      "name": "Join Local",
+      "purpose": "Match and reconcile JSON datasets using exact unique identifiers.",
+      "delivery": "software",
+      "url": "https://9164791490869.gumroad.com/l/oqvzkk",
+      "price_usd": 19,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "incremental-local",
+      "name": "Incremental Local",
+      "purpose": "Prepare changed AI documents for incremental index updates instead of full reprocessing.",
+      "delivery": "software",
+      "url": "https://9164791490869.gumroad.com/l/yylnpi",
+      "price_usd": 29,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    },
+    {
+      "id": "commerce-local",
+      "name": "Commerce Local",
+      "purpose": "Compare estimated resale profitability across supplied product snapshots and identify profit erosion.",
+      "delivery": "software",
+      "url": "https://ochoa14841.gumroad.com/l/iduqgj",
+      "price_usd": 29,
+      "publication_verified": true,
+      "customer_demand_verified": false
+    }
+  ]
+}
