@@ -121,3 +121,32 @@ This package does not include credentials, prepaid
 credits, hosted infrastructure or unlimited execution.
 
 Turning capability into capital.
+
+<!-- MINT-COMMERCIAL-CATALOG-BEGIN -->
+
+## Mint Software
+
+Prefer running your data tools locally?
+Mint also offers downloadable software licenses.
+
+| Software | Capability | Price (USD) |
+|---|---|---:|
+| [Delta Local](https://9164791490869.gumroad.com/l/vvnbpd) | Compare structured data snapshots locally. | $19 |
+| [Guard Local](https://9164791490869.gumroad.com/l/umxqpv) | Validate structured records against defined rules. | $19 |
+| [Data Toolkit](https://9164791490869.gumroad.com/l/wqqbpd) | Six downloadable tools for data and business workflows. | $79 |
+| [Website](https://9164791490869.gumroad.com/l/egmpzt) | Turn supplied website audit findings into prioritized remediation tasks. | $19 |
+| [Prospect](https://9164791490869.gumroad.com/l/nsrxiv) | Qualify supplied prospect records using explicit business rules. | $19 |
+| [Ads](https://9164791490869.gumroad.com/l/qjtqpjd) | Identify changes between supplied advertising snapshots. | $19 |
+| [Margin Local](https://9164791490869.gumroad.com/l/uepnkd) | Calculate resale margins, break-even prices and profitability scenarios. | $29 |
+| [Price Local](https://9164791490869.gumroad.com/l/gfafqb) | Detect price drops and stock changes across product snapshots. | $19 |
+| [Context Local](https://9164791490869.gumroad.com/l/xhqwjf) | Prepare traceable text chunks for AI workflows. | $19 |
+| [Review Local](https://9164791490869.gumroad.com/l/riufut) | Analyze supplied review datasets and generate structured reports. | $19 |
+| [Supplier Local](https://9164791490869.gumroad.com/l/kmrlck) | Compare supplied supplier quotes using normalized costs and deterministic evaluation. | $29 |
+| [Tender Local](https://9164791490869.gumroad.com/l/xqjkuw) | Match supplied procurement notices against explicit opportunity criteria. | $29 |
+| [Join Local](https://9164791490869.gumroad.com/l/oqvzkk) | Match and reconcile JSON datasets using exact unique identifiers. | $19 |
+| [Incremental Local](https://9164791490869.gumroad.com/l/yylnpi) | Prepare changed AI documents for incremental index updates instead of full reprocessing. | $29 |
+
+Prices are catalog observations and may change.
+Check the product page for requirements and license terms.
+
+<!-- MINT-COMMERCIAL-CATALOG-END -->
