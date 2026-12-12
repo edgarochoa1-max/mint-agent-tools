@@ -1,0 +1,123 @@
+# Mint. — Agent Tools
+
+Practical software for data, automation and business.
+
+More value. Less complexity.
+
+## Connect
+
+Use the official Apify MCP endpoint in mcp-config.json
+with a compatible MCP client.
+
+Configure authentication using your own Apify account
+and the authentication mechanism supported by your client.
+Never share or commit credentials.
+
+Documentation: https://docs.apify.com/
+
+Tool discovery has been verified. Execution through MCP
+and agent payment settlement have not yet been verified.
+
+## Available tools
+
+### Margin
+
+Calculate resale profit, ROI, selling costs, break-even prices and acquisition limits using your own comparable sales data.
+
+- Tool: `mintfactory--mint-margin`
+- Required inputs: products
+- Observed primary event price: $0.01
+- Store: https://apify.com/mintfactory/mint-margin
+
+### Forge
+
+Merge, filter, deduplicate and transform supplied JSON datasets with deterministic results.
+
+- Tool: `mintfactory--mint-forge`
+- Required inputs: datasets
+- Observed primary event price: $0.01
+- Store: https://apify.com/mintfactory/mint-forge
+
+### Signal
+
+Match job records and identify changes between snapshots.
+
+- Tool: `mintfactory--mint-signal`
+- Required inputs: previous, current
+- Observed primary event price: $0.01
+- Store: https://apify.com/mintfactory/mint-signal
+
+### Context
+
+Prepare text for RAG and AI workflows with deterministic chunks, exact source offsets and content fingerprints.
+
+- Tool: `mintfactory--mint-context`
+- Required inputs: documents
+- Observed primary event price: $0.01
+- Store: https://apify.com/mintfactory/mint-context
+
+### Delta
+
+Detect additions, removals and changes across datasets.
+
+- Tool: `mintfactory--mint-delta`
+- Required inputs: previous, current
+- Observed primary event price: $0.01
+- Store: https://apify.com/mintfactory/mint-delta
+
+### Pulse
+
+Compare website snapshots and detect changes.
+
+- Tool: `mintfactory--mint-pulse`
+- Required inputs: previous, current
+- Observed primary event price: $0.01
+- Store: https://apify.com/mintfactory/mint-pulse
+
+### Sync
+
+Reconcile inventory snapshots and detect conflicts.
+
+- Tool: `mintfactory--mint-sync`
+- Required inputs: previous, current, target
+- Observed primary event price: $0.01
+- Store: https://apify.com/mintfactory/mint-sync
+
+### Guard
+
+Validate datasets and identify invalid records.
+
+- Tool: `mintfactory--mint-guard`
+- Required inputs: records, rules
+- Observed primary event price: $0.01
+- Store: https://apify.com/mintfactory/mint-guard
+
+### Price
+
+Detect price changes and purchasing opportunities.
+
+- Tool: `mintfactory--mint-price`
+- Required inputs: previous, current
+- Observed primary event price: $0.01
+- Store: https://apify.com/mintfactory/mint-price
+
+### Ads
+
+Compare advertising snapshots and detect changes.
+
+- Tool: `mintfactory--mint-ads`
+- Required inputs: previous, current
+- Observed primary event price: $0.01
+- Store: https://apify.com/mintfactory/mint-ads
+
+## Pricing and execution
+
+Pricing is defined by each Actor's current Store listing.
+A billable event is not necessarily one execution.
+Additional charges and platform conditions may apply.
+Review current pricing before executing a tool.
+
+This package does not include credentials, prepaid
+credits, hosted infrastructure or unlimited execution.
+
+Turning capability into capital.

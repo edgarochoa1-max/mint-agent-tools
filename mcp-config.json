@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "mint": {
+      "url": "https://mcp.apify.com?tools=mintfactory%2Fmint-margin%2Cmintfactory%2Fmint-forge%2Cmintfactory%2Fmint-signal%2Cmintfactory%2Fmint-context%2Cmintfactory%2Fmint-delta%2Cmintfactory%2Fmint-pulse%2Cmintfactory%2Fmint-sync%2Cmintfactory%2Fmint-guard%2Cmintfactory%2Fmint-price%2Cmintfactory%2Fmint-ads&telemetry-enabled=false"
+    }
+  }
+}
