@@ -151,3 +151,28 @@ Check the product page for requirements and license terms.
 - [Commerce Local](https://ochoa14841.gumroad.com/l/iduqgj) — Compare estimated resale profitability across supplied product snapshots and identify profit erosion.
 
 <!-- MINT-COMMERCIAL-CATALOG-END -->
+
+<!-- MINT-COMMERCE-DEMO-BEGIN -->
+
+## Commerce Local — worked example
+
+Supplier costs change. Estimated resale profits change with them.
+
+In a reproducible synthetic test, Commerce Local compared
+three product records:
+
+| Event | Estimated profit change |
+|---|---:|
+| Target profit lost | -$120 |
+| Profit improvement | +$50 |
+| Profit erosion | -$20 |
+| Combined change | -$90 |
+
+Commerce Local runs locally and compares supplied snapshots.
+It does not acquire live marketplace data.
+
+These are synthetic estimates, not realized customer savings.
+
+[Get Commerce Local — $29 USD](https://ochoa14841.gumroad.com/l/iduqgj)
+
+<!-- MINT-COMMERCE-DEMO-END -->
