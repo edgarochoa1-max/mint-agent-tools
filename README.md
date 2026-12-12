@@ -176,3 +176,17 @@ These are synthetic estimates, not realized customer savings.
 [Get Commerce Local — $29 USD](https://ochoa14841.gumroad.com/l/iduqgj)
 
 <!-- MINT-COMMERCE-DEMO-END -->
+
+## Mint product catalog
+
+Practical tools for data and business operations.
+
+Explore 25 cloud and local software products for
+profitability, data quality, reconciliation,
+change detection and AI workflows.
+
+- [Explore the Mint product catalog](catalog/README.md)
+- [Machine-readable catalog](catalog/catalog.json)
+- [Free browser tools](https://mintfactory-tools-20261211192328.netlify.app/)
+
+More value. Less complexity.
