@@ -148,5 +148,6 @@ Mint also offers downloadable software licenses.
 
 Prices are catalog observations and may change.
 Check the product page for requirements and license terms.
+- [Commerce Local](https://ochoa14841.gumroad.com/l/iduqgj) — Compare estimated resale profitability across supplied product snapshots and identify profit erosion.
 
 <!-- MINT-COMMERCIAL-CATALOG-END -->
